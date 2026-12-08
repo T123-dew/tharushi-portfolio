@@ -473,7 +473,7 @@ function App() {
   <p>Sololearn</p>
   <span className="certificate-skill">Python</span>
   <a
-    href="[https://www.sololearn.com/certificates/CC-0HSDUYC3](https://www.sololearn.com/certificates/CC-0HSDUYC3)"
+    href="https://www.linkedin.com/in/tharushi-devindi-4856a9341/overlay/Certifications/1108542391/treasury/?profileId=ACoAAFW1wWUBZ7yoQUfl9plQK7mBTcEML-H1fNI"
     target="_blank"
     rel="noopener noreferrer"
   >
