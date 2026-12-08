@@ -438,75 +438,77 @@ function App() {
 
   <div className="certifications-grid">
 
-    <div className="certification-card">
-      <span className="certificate-date">Nov 2026</span>
-      <h3>SQL (Intermediate)</h3>
-      <p>HackerRank</p>
-      <span className="certificate-skill">SQL</span>
-      <a
-        href="https://www.linkedin.com/in/tharushi-devindi-4856a9341/overlay/Certifications/1313459988/treasury/?profileId=ACoAAFW1wWUBZ7yoQUfl9plQK7mBTcEML-H1fNI"
-        target="_blank"
-        rel="noreferrer"
-      >
-        View Certificate ↗
-      </a>
-    </div>
+   
+<div className="certification-card">
+  <span className="certificate-date">Nov 2026</span>
+  <h3>SQL (Intermediate)</h3>
+  <p>HackerRank</p>
+  <span className="certificate-skill">SQL</span>
+  <a
+    href="https://www.hackerrank.com/certificates/962c1a192cc2"
+    target="_blank"
+    rel="noopener noreferrer"
+  >
+    View Certificate ↗
+  </a>
+</div>
 
-    <div className="certification-card">
-      <span className="certificate-date">Nov 2026</span>
-      <h3>SQL (Basic)</h3>
-      <p>HackerRank</p>
-      <span className="certificate-skill">MySQL</span>
-      <a
-        href="https://www.linkedin.com/in/tharushi-devindi-4856a9341/overlay/Certifications/1313310867/treasury/?profileId=ACoAAFW1wWUBZ7yoQUfl9plQK7mBTcEML-H1fNI"
-        target="_blank"
-        rel="noreferrer"
-      >
-        View Certificate ↗
-      </a>
-    </div>
+<div className="certification-card">
+  <span className="certificate-date">Nov 2026</span>
+  <h3>SQL (Basic)</h3>
+  <p>HackerRank</p>
+  <span className="certificate-skill">MySQL</span>
+  <a
+    href="https://www.hackerrank.com/certificates/a0bd240e2374"
+    target="_blank"
+    rel="noopener noreferrer"
+  >
+    View Certificate ↗
+  </a>
+</div>
 
-    <div className="certification-card">
-      <span className="certificate-date">Sep 2026</span>
-      <h3>Python Programming Certificate</h3>
-      <p>Sololearn</p>
-      <span className="certificate-skill">Python</span>
-      <a
-        href="https://www.linkedin.com/in/tharushi-devindi-4856a9341/overlay/Certifications/1108542391/treasury/?profileId=ACoAAFW1wWUBZ7yoQUfl9plQK7mBTcEML-H1fNI"
-        target="_blank"
-        rel="noreferrer"
-      >
-        View Certificate ↗
-      </a>
-    </div>
+<div className="certification-card">
+  <span className="certificate-date">Sep 2026</span>
+  <h3>Python Programming Certificate</h3>
+  <p>Sololearn</p>
+  <span className="certificate-skill">Python</span>
+  <a
+    href="https://www.linkedin.com/in/tharushi-devindi-4856a9341/overlay/Certifications/1108542391/treasury/?profileId=ACoAAFW1wWUBZ7yoQUfl9plQK7mBTcEML-H1fNI"
+    target="_blank"
+    rel="noopener noreferrer"
+  >
+    View Certificate ↗
+  </a>
+</div>
 
-    <div className="certification-card">
-      <span className="certificate-date">Jan 2026</span>
-      <h3>Cloud 101: Powered by AWS</h3>
-      <p>AWS Student Builder Group at NIBM</p>
-      <span className="certificate-skill">Amazon Web Services</span>
-      <a
-        href="https://www.linkedin.com/in/tharushi-devindi-4856a9341/overlay/Certifications/61449225/treasury/?profileId=ACoAAFW1wWUBZ7yoQUfl9plQK7mBTcEML-H1fNI"
-        target="_blank"
-        rel="noreferrer"
-      >
-        View Certificate ↗
-      </a>
-    </div>
+<div className="certification-card">
+  <span className="certificate-date">Jan 2026</span>
+  <h3>Cloud 101: Powered by AWS</h3>
+  <p>AWS Student Builder Group at NIBM</p>
+  <span className="certificate-skill">Amazon Web Services</span>
+  <a
+    href="https://www.linkedin.com/in/tharushi-devindi-4856a9341/overlay/Certifications/61449225/treasury/?profileId=ACoAAFW1wWUBZ7yoQUfl9plQK7mBTcEML-H1fNI"
+    target="_blank"
+    rel="noopener noreferrer"
+  >
+    View Certificate ↗
+  </a>
+</div>
 
-    <div className="certification-card">
-      <span className="certificate-date">Nov 2025</span>
-      <h3>Certified Software Quality Assurance Tester</h3>
-      <p>FSD Academy</p>
-      <span className="certificate-skill">Software Testing</span>
-      <a
-        href="https://www.linkedin.com/in/tharushi-devindi-4856a9341/overlay/Certifications/1966943458/treasury/?profileId=ACoAAFW1wWUBZ7yoQUfl9plQK7mBTcEML-H1fNI"
-        target="_blank"
-        rel="noreferrer"
-      >
-        View Certificate ↗
-      </a>
-    </div>
+<div className="certification-card">
+  <span className="certificate-date">Nov 2025</span>
+  <h3>Certified Software Quality Assurance Tester</h3>
+  <p>FSD Academy</p>
+  <span className="certificate-skill">Software Testing</span>
+  <a
+    href="https://www.linkedin.com/in/tharushi-devindi-4856a9341/overlay/Certifications/1966943458/treasury/?profileId=ACoAAFW1wWUBZ7yoQUfl9plQK7mBTcEML-H1fNI"
+    target="_blank"
+    rel="noopener noreferrer"
+  >
+    View Certificate ↗
+  </a>
+</div>
+
 
   </div>
 </section>
