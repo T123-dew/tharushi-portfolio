@@ -101,13 +101,16 @@ body {
   font-weight: 800;
   line-height: 1.2;
   margin-bottom: 20px;
+  color: #ffffff;
 }
 
 .hero h1 span {
   background: linear-gradient(90deg, #36d4e8, #0066d6);
   background-clip: text;
   -webkit-background-clip: text;
-  color: transparent;
+  -webkit-text-fill-color: transparent;
+  color: #36d4e8;
+  
 }
 
 .hero h2 {
